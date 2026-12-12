@@ -23,11 +23,13 @@ Também podes ajudar a **atualizar datas** de programas que já cá estão. Cada
 ## 📋 Programas
 
 <!-- PROGRAMMES:START -->
-**6 programas de 4 empresas** · 0 com candidaturas abertas · atualizado automaticamente a 2026-12-12
+**36 programas de 24 empresas** · 1 com candidaturas abertas · atualizado automaticamente a 2026-12-12
 
 ### 🟢 Candidaturas abertas
 
-_Nenhum programa nesta secção de momento._
+| Empresa | Programa | Tipo | Áreas | Local | Prazo | Link |
+|---|---|---|---|---|---|---|
+| **Fidelidade** | Boomerang | Trainee | Data/Analytics, Finanças, Marketing, Comunicação, Comercial, Tecnologia | Lisboa | 2027-05-24 | [Candidatar](https://talentojovem.com/fidelidade/) |
 
 ### 🗓️ Abrem brevemente
 
@@ -39,12 +41,41 @@ Programas recorrentes cujas datas desta edição ainda não são conhecidas. Vis
 
 | Empresa | Programa | Tipo | Áreas | Local | Prazo | Link |
 |---|---|---|---|---|---|---|
-| **EDP** | EDP Global Graduate Program | Graduate | Várias | Lisboa, Vários | costuma abrir: mar | [Candidatar](https://www.edp.com/en/edp-trainee-program) |
+| **Auchan** | Programa Shadow | Trainee | Gestão, Logística, Tecnologia, Data/Analytics | Lisboa | a confirmar | [Candidatar](https://www.auchan-retail.pt/vou-ser-shadow/) |
+| **Banco BPI** | Academia Comercial BPI | Trainee | Comercial | Vários | a confirmar | [Candidatar](https://bpi.programatrainees.pt/comercial/) |
+| **Banco BPI** | Academia de Riscos BPI | Trainee | Data/Analytics, Finanças | Lisboa | a confirmar | [Candidatar](https://bpi.programatrainees.pt/riscos/) |
+| **Banco BPI** | Academia Private Banking BPI | Trainee | Finanças, Comercial | Lisboa, Porto | a confirmar | [Candidatar](https://bpi.programatrainees.pt/private/) |
+| **Bosch** | Jump In | Estágio profissional | Várias | Vários | a confirmar | [Candidatar](https://www.bosch.pt/carreiras/estudantes-e-recem-graduados/) |
+| **Caixa Geral de Depósitos** | Programa Geração Caixa | Trainee | Várias | Vários | a confirmar | [Candidatar](https://www.cgd.pt/Institucional/Recrutamento/Pages/programa-geracao-caixa.aspx) |
+| **Critical Software** | Internships 2027 | Estágio curricular | Tecnologia, Engenharia | Vários | a confirmar | [Candidatar](https://criticalsoftware.com/internships) |
+| **Crédito Agrícola** | Programa de Estágios CA EDUCA | Estágio profissional | Várias | Portugal | a confirmar | [Candidatar](https://www.creditoagricola.pt/institucional/recursos-humanos/candidaturas-ca-educa-2026) |
+| **CTT** | Programa de Trainees | Trainee | Várias | Portugal | a confirmar | [Candidatar](https://www.ctt.pt/grupo-ctt/carreiras/mais-experiencia/programa-de-trainees) |
+| **Deloitte** | U@Deloitte | Estágio de verão | Economia, Gestão, Tecnologia | Portugal | a confirmar | [Candidatar](https://www.deloitte.com/pt/pt/careers/explore-your-fit/students/u-deloitte.html) |
+| **EDP** | EDP Global Graduate Program | Graduate | Várias | Vários | a confirmar | [Candidatar](https://www.edp.com/en/edp-trainee-program) |
 | **EDP** | EDP Professional Internship | Estágio profissional | Várias | Vários | a confirmar | [Candidatar](https://www.edp.com/en/careers/job-opportunities/start-your-career/edp-professional-internship) |
 | **EDP** | EDP Summer Internship | Estágio de verão | Várias | Vários | a confirmar | [Candidatar](https://www.edp.com/en/careers/job-opportunities/start-your-career/edp-summer-internship) |
-| **Galp** | Generation Galp | Trainee | Várias | Lisboa | a confirmar | [Candidatar](https://www.galp.com/corp/en/people/young-talent/generation-galp) |
-| **Jerónimo Martins** | Trainee Programme | Trainee | Várias | Lisboa | costuma abrir: set | [Candidatar](https://careers.jeronimomartins.com/job/Lisboa-Trainee-Programme-2026-1649-033/1324778255) |
-| **Sonae** | Programa Contacto | Trainee | Várias | Vários | costuma abrir: mar | [Candidatar](https://www.sonae.pt/) |
+| **EY** | New EYers | Graduate | Auditoria, Consultoria | Vários | a confirmar | [Candidatar](https://www.ey.com/pt_pt/careers/whyey) |
+| **Galp** | Generation Galp | Trainee | Várias | Portugal | a confirmar | [Candidatar](https://www.galp.com/corp/en/people/young-talent/generation-galp) |
+| **Jerónimo Martins** | Estágios Curriculares | Estágio curricular | Várias | Lisboa | a confirmar | [Candidatar](https://www.jeronimomartins.com/pt/carreiras/estudantes-e-recem-licenciados/estagios-curriculares/) |
+| **Jerónimo Martins** | Programa de Estágios de Verão | Estágio de verão | Várias | Portugal | a confirmar | [Candidatar](https://www.jeronimomartins.com/pt/carreiras/estudantes-e-recem-licenciados/programa-de-estagios-de-verao/) |
+| **Jerónimo Martins** | Programa de Estágios Profissionais | Estágio profissional | Várias | Lisboa | costuma abrir: out | [Candidatar](https://www.jeronimomartins.com/pt/carreiras/estudantes-e-recem-licenciados/programa-de-estagios-profissionais/) |
+| **Jerónimo Martins** | Trainee Programme | Trainee | Várias | Portugal | costuma abrir: set | [Candidatar](https://www.jeronimomartins.com/en/careers/students-and-recent-graduates/trainee-programme/) |
+| **KPMG** | Estágios Curriculares e Extracurriculares | Estágio curricular | Gestão, Economia, Finanças, Engenharia, Jurídico | Vários | costuma abrir: mar | [Candidatar](https://kpmg.com/pt/pt/carreiras/estagios.html) |
+| **KPMG** | Graduates Programme | Graduate | Auditoria, Jurídico, Consultoria, Sustentabilidade, Tecnologia | Vários | a confirmar | [Candidatar](https://kpmg.com/pt/pt/carreiras/recem-graduados.html) |
+| **L'Oréal** | L'Oréal Internship Program | Estágio profissional | Marketing, Comercial, Comunicação, Data/Analytics, Logística | Lisboa | a confirmar | [Candidatar](https://trainees.loreal.pt/) |
+| **Lidl** | Estágios Profissionais | Estágio profissional | Várias | Vários | costuma abrir: contínuo | [Candidatar](https://empregos.lidl.pt/como-ser-teamlidl/programas-de-estagio/estagios-profissionais) |
+| **Lidl** | Lidl Summer UP | Estágio de verão | Várias | Portugal | a confirmar | [Candidatar](https://empregos.lidl.pt/como-ser-teamlidl/programas-de-estagio/lidl-summer-up) |
+| **Lidl** | Management Trainee Programme | Trainee | Comercial, Logística | Portugal | a confirmar | [Candidatar](https://empregos.lidl.pt/como-ser-teamlidl/programas-de-estagio/management-trainee) |
+| **Mota-Engil** | LearnME | Estágio de verão | Várias | Lisboa, Porto | a confirmar | [Candidatar](https://careers.mota-engil.com/content/LearnMe/?locale=pt_PT) |
+| **NOS** | NOS Alfa | Trainee | Gestão, Data/Analytics, Tecnologia, Engenharia | Lisboa, Porto | a confirmar | [Candidatar](https://recrutamento.nos.pt/content/Trainees/?locale=pt_PT) |
+| **novobanco** | Estágios de Verão Universitários | Estágio de verão | Várias | Vários | costuma abrir: abr | [Candidatar](https://www.novobanco.pt/recrutamento/estagios/estagios-verao) |
+| **REN** | Estágios Académicos | Estágio curricular | Várias | Lisboa, Porto | costuma abrir: contínuo | [Candidatar](https://www.ren.pt/pt-pt/pessoas/estagios-academicos) |
+| **REN** | Estágios de Verão | Estágio de verão | Várias | Lisboa, Porto | costuma abrir: mar | [Candidatar](https://www.ren.pt/pt-pt/pessoas/estagios-de-verao) |
+| **REN** | Programa de Trainees | Trainee | Várias | Lisboa, Porto | costuma abrir: fev | [Candidatar](https://www.ren.pt/pt-pt/pessoas/programa-de-trainees) |
+| **Santander** | Retail Graduate Program | Graduate | Tecnologia, Engenharia, Data/Analytics | Portugal | costuma abrir: mar | [Candidatar](https://www.santander.com/en/careers/where-you-want-to-create-an-impact/santander-future-talent/santander-retail-graduate-program) |
+| **Sonae** | Programa Contacto | Trainee | Várias | Porto, Lisboa | a confirmar | [Candidatar](https://www.sonae.pt/pt/talento/programa-contacto) |
+| **TAP Air Portugal** | First Flight – Programa de Trainees | Trainee | Várias | Lisboa | a confirmar | [Candidatar](https://recrutamento.tap.pt/go/Internships-&-Trainee/742402/) |
+| **Volkswagen Autoeuropa** | Programa de Estágio Profissional | Estágio profissional | Várias | Palmela | a confirmar | [Candidatar](https://www.volkswagenautoeuropa.pt/carreiras/) |
 
 <details>
 <summary>🔴 Fechados recentemente</summary>

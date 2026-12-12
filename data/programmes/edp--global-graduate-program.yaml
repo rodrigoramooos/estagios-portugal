@@ -2,15 +2,15 @@ company: EDP
 programme: EDP Global Graduate Program
 type: graduate
 areas: [varias]
-locations: [Lisboa, Vários]
-audience: [finalista, recem-graduado]
+locations: [Vários]
+audience: [mestrado, recem-graduado]
 duration_months: 18
-paid: true
+paid: null
 salary: null
 opens: null
 deadline: null
-typical_opening: marco
+typical_opening: null
 link: https://www.edp.com/en/edp-trainee-program
-notes: Antigo EDP Trainee Program. Programa global com rotações entre áreas e países.
+notes: Antigo EDP Trainee Program. Programa global de 18 meses com três rotações. Para estudantes de mestrado ou recém-graduados com até dois anos de experiência.
 last_verified: 2026-12-12
 added_by: rodrigoramooos
