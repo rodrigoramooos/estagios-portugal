@@ -1,0 +1,36 @@
+# Copia este modelo para data/programmes/empresa--programa.yaml
+# Campos obrigatórios: company, programme, type, areas, locations, audience, link, added_by
+# Se não souberes um valor opcional, deixa "null".
+
+company: Nome da Empresa
+programme: Nome do Programa
+
+# trainee | graduate | estagio-profissional | estagio-curricular | estagio-verao
+type: trainee
+
+# Uma ou mais: gestao, financas, economia, marketing, comercial, data-analytics,
+# tecnologia, engenharia, consultoria, auditoria, rh, logistica, operacoes,
+# juridico, comunicacao, sustentabilidade, varias
+areas: [gestao, data-analytics]
+
+# Cidades (ou Vários / Remoto)
+locations: [Lisboa]
+
+# Uma ou mais: licenciatura, mestrado, finalista, recem-graduado, profissional-ctesp
+audience: [mestrado, recem-graduado]
+
+duration_months: 12        # ou null
+paid: true                 # true, false ou null se não souberes
+salary: null               # só se for público, ex.: "1200€ brutos/mês"
+
+opens: 2027-01-15          # AAAA-MM-DD ou null
+deadline: 2027-03-31       # AAAA-MM-DD ou null
+
+# Mês em que costuma abrir (útil se ainda não há datas):
+# janeiro ... dezembro (sem acentos: marco) ou continuo
+typical_opening: null
+
+link: https://empresa.pt/carreiras/programa   # página oficial, https
+notes: null                # curto e factual
+last_verified: 2027-01-10  # data em que confirmaste na página oficial
+added_by: o-teu-username   # o teu username do GitHub, sem @

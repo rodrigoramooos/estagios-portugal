@@ -1,0 +1,25 @@
+name: Informação errada ou desatualizada
+description: Um programa tem datas, link ou dados errados
+labels: ["desatualizado"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Obrigado! Se puderes, **corrige diretamente o ficheiro** com um pull request ([guia](../blob/main/CONTRIBUTING.md)). É mais rápido e ficas nos créditos.
+  - type: input
+    id: programa
+    attributes:
+      label: Programa
+      placeholder: "ex.: Galp — Generation Galp"
+    validations:
+      required: true
+  - type: textarea
+    id: problema
+    attributes:
+      label: O que está errado?
+    validations:
+      required: true
+  - type: input
+    id: fonte
+    attributes:
+      label: Link oficial com a informação correta

@@ -1,0 +1,31 @@
+name: Validação
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Validar programas
+        run: python scripts/validate.py
+      - name: Testar geração do README
+        run: python scripts/build_readme.py
+      - name: Avisar sobre edições manuais do README
+        if: github.event_name == 'pull_request'
+        run: |
+          git fetch origin "${{ github.base_ref }}" --depth=1
+          if git diff --name-only "origin/${{ github.base_ref }}" HEAD | grep -qx 'README.md'; then
+            echo "::warning file=README.md::Não é preciso editar o README.md. As tabelas são geradas automaticamente."
+          fi

@@ -1,0 +1,7 @@
+file,company,programme,type,areas,locations,audience,duration_months,paid,salary,opens,deadline,typical_opening,status,link,last_verified,added_by
+edp--global-graduate-program.yaml,EDP,EDP Global Graduate Program,graduate,varias,Lisboa;Vários,finalista;recem-graduado,18,True,,,,marco,a-confirmar,https://www.edp.com/en/edp-trainee-program,2026-12-12,rodrigoramooos
+edp--professional-internship.yaml,EDP,EDP Professional Internship,estagio-profissional,varias,Vários,recem-graduado,12,,,,,,a-confirmar,https://www.edp.com/en/careers/job-opportunities/start-your-career/edp-professional-internship,2026-12-12,rodrigoramooos
+edp--summer-internship.yaml,EDP,EDP Summer Internship,estagio-verao,varias,Vários,licenciatura;mestrado,,,,,,,a-confirmar,https://www.edp.com/en/careers/job-opportunities/start-your-career/edp-summer-internship,2026-12-12,rodrigoramooos
+galp--generation-galp.yaml,Galp,Generation Galp,trainee,varias,Lisboa,mestrado,12,,,,,,a-confirmar,https://www.galp.com/corp/en/people/young-talent/generation-galp,2026-12-12,rodrigoramooos
+jeronimo-martins--trainee-programme.yaml,Jerónimo Martins,Trainee Programme,trainee,varias,Lisboa,mestrado;recem-graduado,24,,,,,setembro,a-confirmar,https://careers.jeronimomartins.com/job/Lisboa-Trainee-Programme-2026-1649-033/1324778255,2026-12-12,rodrigoramooos
+sonae--programa-contacto.yaml,Sonae,Programa Contacto,trainee,varias,Vários,finalista;recem-graduado;licenciatura;mestrado,,True,,,,marco,a-confirmar,https://www.sonae.pt/,,rodrigoramooos
