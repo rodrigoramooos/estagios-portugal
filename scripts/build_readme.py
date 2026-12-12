@@ -120,7 +120,7 @@ def build_section(entries: list[dict]) -> str:
 
 def write_csv(entries: list[dict]) -> None:
     with CSV_PATH.open("w", newline="", encoding="utf-8") as f:
-        writer = csv.DictWriter(f, fieldnames=CSV_FIELDS)
+        writer = csv.DictWriter(f, fieldnames=CSV_FIELDS, lineterminator="\n")
         writer.writeheader()
         for e in sorted(entries, key=lambda e: e["_file"]):
             writer.writerow({
