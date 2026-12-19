@@ -23,7 +23,7 @@ Também podes ajudar a **atualizar datas** de programas que já cá estão. Cada
 ## 📋 Programas
 
 <!-- PROGRAMMES:START -->
-**36 programas de 24 empresas** · 1 com candidaturas abertas · atualizado automaticamente a 2026-12-18
+**36 programas de 24 empresas** · 1 com candidaturas abertas · atualizado automaticamente a 2026-12-19
 
 ### 🟢 Candidaturas abertas
 
